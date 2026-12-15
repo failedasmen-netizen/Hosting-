@@ -57,7 +57,7 @@ YOUR_USERNAME = '@ShownOfficial'
 UPDATE_CHANNEL = 'https://t.me/shownXofficial'
 
 # This group receives the uploaded files only. Approvals and reports stay in admin DMs.
-FILE_LOG_GROUP_ID = 
+FILE_LOG_GROUP_ID = -1005986498339
 REJECT_CONTACT = '@shownXcontactbot'
 
 A4F_API_URL = "https://samuraiapi.in/v1/chat/completions"
