@@ -50,15 +50,15 @@ def get_uptime():
     minutes, seconds = divmod(remainder, 60)
     return f"{days}d {hours}h {minutes}m {seconds}s"
 
-TOKEN = ''
-OWNER_ID = 8062871988
-ADMIN_ID = 8062871988
-YOUR_USERNAME = '@flirts_x'
-UPDATE_CHANNEL = 'https://t.me/osintxher'
+TOKEN = '9088941261:AAGZLtbuGS49lhrjrOLWRCyprDkqRiOdiYY'
+OWNER_ID = 8695946179
+ADMIN_ID = 8695946179
+YOUR_USERNAME = '@ShownOfficial'
+UPDATE_CHANNEL = 'https://t.me/shownXofficial'
 
 # This group receives the uploaded files only. Approvals and reports stay in admin DMs.
 FILE_LOG_GROUP_ID = 
-REJECT_CONTACT = '@heartfailer'
+REJECT_CONTACT = '@shownXcontactbot'
 
 A4F_API_URL = "https://samuraiapi.in/v1/chat/completions"
 A4F_API_KEY = "sk-NK6SS9tpWghyFJwkZLoCis1sMaF6RwQ5WF09mUoKKR0VKCm7"
